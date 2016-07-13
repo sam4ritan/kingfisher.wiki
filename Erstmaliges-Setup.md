@@ -26,6 +26,8 @@ Rechtsklick auf die Datei _kingfisher.jar_; _Eigenschaften > Berechtigung > Ist 
 
 ###Über die Konsole:
 
-`chmod u+x kingfisher.jar` **ODER**
+`chmod u+x kingfisher.jar` 
+
+**ODER**
 
 `chmod +x kingfisher.jar` **Beachten Sie, dass durch letzteres ein Sicherheitsrisiko entstehen kann, da mehr Nutzer (genauer gesagt: Alle) als nötig die Berechtigung zum Ausführen des Programms bekommen!**
